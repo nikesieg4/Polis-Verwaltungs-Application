@@ -1,0 +1,21 @@
+[
+  {
+    "name": "aufbau",
+    "description": "Richtet den Bot ein: Forum für die Akten und Rollen mit Zugriff festlegen",
+    "contexts": [0],
+    "default_member_permissions": "32"
+  },
+  {
+    "name": "panel",
+    "description": "Schickt das Akten-Panel in einen Kanal",
+    "contexts": [0],
+    "options": [
+      {
+        "type": 3,
+        "name": "kanal_id",
+        "description": "ID des Kanals, in den das Panel geschickt wird",
+        "required": false
+      }
+    ]
+  }
+]

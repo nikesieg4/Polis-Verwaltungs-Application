@@ -1,0 +1,17 @@
+name = "bcpp-aktenverwaltung"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+# Nicht geheim. Bot-Token und Public Key kommen als Secrets (GitHub → Cloudflare).
+DISCORD_APPLICATION_ID = "1574700107566284830"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bcpp"
+database_id = "7ca53ad3-2f74-4dda-a75a-7be33981e517"
+migrations_dir = "migrations"

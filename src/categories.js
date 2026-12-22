@@ -1,4 +1,3 @@
-'use strict';
 // Alle Eintragsarten einer Personalakte.
 // Feldtypen: short | paragraph | select   (max. 4 Felder, das 5. Modal-Feld ist der Beamte)
 
@@ -168,4 +167,4 @@ function summary(entry) {
   return d[first.id] || '—';
 }
 
-module.exports = { TYPES, AKTE_FIELDS, ABTEILUNGEN, abteilungName, summary };
+export { TYPES, AKTE_FIELDS, ABTEILUNGEN, abteilungName, summary };
